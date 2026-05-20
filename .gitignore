@@ -1,0 +1,28 @@
+# Keil MDK build outputs
+*.o
+*.crf
+*.d
+*.axf
+*.hex
+*.htm
+*.dep
+*.iex
+*.lnp
+*.lst
+*.map
+*.build_log.htm
+*.tra
+
+# Keil MDK project local
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+JLinkSettings.ini
+
+# Build output directories
+MDK-ARM/totle/
+MDK-ARM/DebugConfig/
+
+# IDE temp
+*.scvd
+*.uvprojx.bak
